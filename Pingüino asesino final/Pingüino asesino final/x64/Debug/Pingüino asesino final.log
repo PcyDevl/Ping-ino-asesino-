@@ -1,0 +1,12 @@
+﻿  Pingüino asesino final.cpp
+C:\Users\percy\OneDrive\Desktop\xd\Pingüino asesino final\Pingüino asesino final\Pingüino asesino final.cpp(175,12): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\percy\OneDrive\Desktop\xd\Pingüino asesino final\Pingüino asesino final\Pingüino asesino final.cpp(175,35): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\percy\OneDrive\Desktop\xd\Pingüino asesino final\Pingüino asesino final\Pingüino asesino final.cpp(198,12): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\percy\OneDrive\Desktop\xd\Pingüino asesino final\Pingüino asesino final\Pingüino asesino final.cpp(198,35): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\percy\OneDrive\Desktop\xd\Pingüino asesino final\Pingüino asesino final\Pingüino asesino final.cpp(238,13): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\percy\OneDrive\Desktop\xd\Pingüino asesino final\Pingüino asesino final\Pingüino asesino final.cpp(289,56): warning C4267: '=': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\percy\OneDrive\Desktop\xd\Pingüino asesino final\Pingüino asesino final\Pingüino asesino final.cpp(309,24): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\percy\OneDrive\Desktop\xd\Pingüino asesino final\Pingüino asesino final\Pingüino asesino final.cpp(324,56): warning C4267: '=': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\percy\OneDrive\Desktop\xd\Pingüino asesino final\Pingüino asesino final\Pingüino asesino final.cpp(441,20): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\percy\OneDrive\Desktop\xd\Pingüino asesino final\Pingüino asesino final\Pingüino asesino final.cpp(441,43): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+  Pingüino asesino final.vcxproj -> C:\Users\percy\OneDrive\Desktop\xd\Pingüino asesino final\x64\Debug\Pingüino asesino final.exe
